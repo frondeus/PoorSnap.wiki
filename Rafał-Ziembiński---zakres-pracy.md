@@ -3,7 +3,7 @@ Na rzecz procesu developmentu aplikacji, przyjmuję, że docelowa wersja systemu
 
 W ramach interfejsu, do zaimplementowania są następujące metody:
 
-*Connect - odpowiadająca za połączenie ze wskazanym urządzeniem
-*Send - odpowiadająca za wysyłanie wiadomości
-*Scan - odpowiadająca za wyszukiwanie dostępnych urządzeń
-*Disconnect - odpowiadająca za przerwanie połączenia
+* Connect - odpowiadająca za połączenie ze wskazanym urządzeniem
+* Send - odpowiadająca za wysyłanie wiadomości
+* Scan - odpowiadająca za wyszukiwanie dostępnych urządzeń
+* Disconnect - odpowiadająca za przerwanie połączenia
