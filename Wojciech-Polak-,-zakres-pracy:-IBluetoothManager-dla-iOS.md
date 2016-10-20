@@ -9,4 +9,4 @@ Moduł ten ma 4 publiczne metody (**input**):
 * Disconnect -> Polecenie kończące rozmowę z użytkownikiem. Po rozłączeniu jako **output** wysyłamy informację do `IConnectionHandler`.
 * SendMessage -> Polecenie przyjmuje `Models.Message`. Wysyła wiadomość przez sieć do obecnie podłączonego użytkownika. Nie zwraca żadnego **output**.
 
-Oprócz tego implementacja ta wysyła output do `IMessageHandler` wszystkie wiadomości odebrane przez sprzęt.
+Oprócz tego implementacja ta wysyła output do `IMessageHandler` wszystkie wiadomości odebrane przez sprzęt (`Models.Message`)
