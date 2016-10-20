@@ -1,4 +1,4 @@
-Jako zakres moich obowiązków przyjmuję implementację części logiki na system Android, reprezentowanej przez interfejs # IBluetoothManager
+Jako zakres moich obowiązków przyjmuję implementację części logiki na system Android, reprezentowanej przez interfejs IBluetoothManager.
 Na rzecz procesu developmentu aplikacji, przyjmuję, że docelowa wersja systemu to 6.0
 
 W ramach interfejsu, do zaimplementowania są następujące metody:
